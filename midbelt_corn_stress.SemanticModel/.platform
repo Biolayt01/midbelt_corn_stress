@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "midbelt_corn_stress"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4dad6271-42d6-45b9-82ad-8f60b2e0bd29"
+  }
+}
